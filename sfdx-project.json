@@ -6,6 +6,7 @@
     }
   ],
   "name": "orgfarm",
+  "description": "Salesforce DX project for OrgFarm",
   "namespace": "",
   "sfdcLoginUrl": "https://login.salesforce.com",
   "sourceApiVersion": "62.0"
