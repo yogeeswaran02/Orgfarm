@@ -1,4 +1,5 @@
 {
+  "comment": "SFDX project for orgfarm — managed by SF Dev Agent",
   "packageDirectories": [
     {
       "path": "force-app",
