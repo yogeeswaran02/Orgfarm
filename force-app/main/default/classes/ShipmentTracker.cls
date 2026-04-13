@@ -11,20 +11,20 @@ public without sharing class ShipmentTracker implements Schedulable {
             return;
         }
 
-        List<Refund__c> pendingRefunds = getPendingRefunds();
+        List<TrexAI__Refund__c> pendingRefunds = getPendingRefunds();
         sendEmail(orders, pendingRefunds);
     }
 
-    public List<Refund__c> getPendingRefunds() {
+    public List<TrexAI__Refund__c> getPendingRefunds() {
         return [
-            SELECT Name, Order_Number__c, Amount__c, Status__c 
-            FROM Refund__c 
-            WHERE Status__c = 'Pending'
+            SELECT Name, TrexAI__Order_Number__c, TrexAI__Amount__c, TrexAI__Status__c 
+            FROM TrexAI__Refund__c 
+            WHERE TrexAI__Status__c = 'Pending'
             LIMIT 1000
         ];
     }
 
-    private void sendEmail(List<Order> orders, List<Refund__c> pendingRefunds) {
+    private void sendEmail(List<Order> orders, List<TrexAI__Refund__c> pendingRefunds) {
         Messaging.SingleEmailMessage mail = new Messaging.SingleEmailMessage();
         String userEmail = UserInfo.getUserEmail();
         mail.setToAddresses(new String[] { userEmail });
@@ -59,12 +59,12 @@ public without sharing class ShipmentTracker implements Schedulable {
             body += '<thead><tr><th>Refund Name</th><th>Order Number</th><th>Amount</th><th>Status</th></tr></thead>';
             body += '<tbody>';
 
-            for (Refund__c ref : pendingRefunds) {
+            for (TrexAI__Refund__c ref : pendingRefunds) {
                 body += '<tr>';
                 body += '<td>' + ref.Name + '</td>';
-                body += '<td>' + ref.Order_Number__c + '</td>';
-                body += '<td>' + ref.Amount__c + '</td>';
-                body += '<td>' + ref.Status__c + '</td>';
+                body += '<td>' + ref.TrexAI__Order_Number__c + '</td>';
+                body += '<td>' + ref.TrexAI__Amount__c + '</td>';
+                body += '<td>' + ref.TrexAI__Status__c + '</td>';
                 body += '</tr>';
             }
             body += '</tbody></table>';

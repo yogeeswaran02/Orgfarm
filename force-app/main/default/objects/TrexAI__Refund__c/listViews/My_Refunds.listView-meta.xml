@@ -2,9 +2,9 @@
 <ListView xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>My_Refunds</fullName>
     <columns>NAME</columns>
-    <columns>Order_Number__c</columns>
-    <columns>Amount__c</columns>
-    <columns>Status__c</columns>
+    <columns>TrexAI__Order_Number__c</columns>
+    <columns>TrexAI__Amount__c</columns>
+    <columns>TrexAI__Status__c</columns>
     <filterScope>Mine</filterScope>
     <label>My Refunds</label>
 </ListView>

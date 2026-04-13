@@ -95,16 +95,16 @@ private class ShipmentTrackerTest {
         ord.Status = 'Activated';
         update ord;
 
-        Refund__c ref = new Refund__c(
-            Order_Number__c = 'ORD-123',
-            Amount__c = 100.00,
-            Status__c = 'Pending'
+        TrexAI__Refund__c ref = new TrexAI__Refund__c(
+            TrexAI__Order_Number__c = 'ORD-123',
+            TrexAI__Amount__c = 100.00,
+            TrexAI__Status__c = 'Pending'
         );
         insert ref;
 
         Test.startTest();
         ShipmentTracker tracker = new ShipmentTracker();
-        List<Refund__c> pending = tracker.getPendingRefunds();
+        List<TrexAI__Refund__c> pending = tracker.getPendingRefunds();
         System.assertEquals(1, pending.size(), 'Should find one pending refund');
         
         // Execute the job logic directly to verify email construction
