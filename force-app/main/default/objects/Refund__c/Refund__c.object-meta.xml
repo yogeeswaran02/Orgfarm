@@ -9,6 +9,23 @@
         <type>AutoNumber</type>
     </nameField>
     <sharingModel>ReadWrite</sharingModel>
+    <enableFeeds>true</enableFeeds>
+    <actionOverrides>
+        <actionName>View</actionName>
+        <comment>Action override updated by Lightning Experience App Builder or during deployment.</comment>
+        <content>Refund_Record_Page</content>
+        <formFactor>Large</formFactor>
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        <type>Flexipage</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>View</actionName>
+        <comment>Action override updated by Lightning Experience App Builder or during deployment.</comment>
+        <content>Refund_Record_Page</content>
+        <formFactor>Small</formFactor>
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        <type>Flexipage</type>
+    </actionOverrides>
     <compactLayoutAssignment>Refund_Compact_Layout</compactLayoutAssignment>
     <visibility>Public</visibility>
 </CustomObject>
