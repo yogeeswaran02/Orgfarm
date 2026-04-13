@@ -8,26 +8,31 @@
         <allowEdit>true</allowEdit>
         <allowRead>true</allowRead>
         <modifyAllRecords>true</modifyAllRecords>
-        <object>Refund__c</object>
+        <object>TrexAI__Refund__c</object>
         <viewAllRecords>true</viewAllRecords>
     </objectPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>Refund__c.Amount__c</field>
+        <field>TrexAI__Refund__c.TrexAI__Amount__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>Refund__c.Order_Number__c</field>
+        <field>TrexAI__Refund__c.TrexAI__Escalated__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>Refund__c.Status__c</field>
+        <field>TrexAI__Refund__c.TrexAI__Order_Number__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>TrexAI__Refund__c.TrexAI__Status__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <tabSettings>
-        <tab>Refund__c</tab>
+        <tab>TrexAI__Refund__c</tab>
         <visibility>Visible</visibility>
     </tabSettings>
 </PermissionSet>
